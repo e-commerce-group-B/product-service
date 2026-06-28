@@ -1,5 +1,7 @@
 target/
 !.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
 .idea/
 *.iws
 *.iml
@@ -11,4 +13,3 @@ target/
 *.log
 .DS_Store
 .env
-*.md
